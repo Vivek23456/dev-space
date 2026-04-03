@@ -1,4 +1,4 @@
-# DevSpace Dashboard
+# DevSpace Dashboard sry incompleted .... just tried but didnt work well 
 
 A developer-focused overlay for GNOME Shell — press **F12** anywhere to summon a full-screen dashboard with a live clock, system monitor, focus timer, mini calendar, and one-click quick commands.
 
