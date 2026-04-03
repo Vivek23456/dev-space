@@ -1,0 +1,194 @@
+/* ── DevSpace Dashboard — GNOME Shell Stylesheet ─────────────── */
+
+.devspace-overlay {
+  background: rgba(10, 12, 20, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 18px;
+  spacing: 12px;
+}
+
+.ds-header {
+  spacing: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+.ds-title {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 15px;
+  font-weight: 600;
+  color: #8ab4f8;
+  letter-spacing: 3px;
+}
+
+.ds-hotkey-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  background: rgba(91,141,238,0.15);
+  border: 1px solid rgba(91,141,238,0.35);
+  border-radius: 6px;
+  padding: 2px 8px;
+  color: #8ab4f8;
+}
+
+.ds-row {
+  spacing: 10px;
+}
+
+/* ── Cards ───────────────────────────────────────────── */
+.ds-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  padding: 14px;
+  spacing: 8px;
+  min-width: 220px;
+}
+
+.ds-card-wide {
+  min-width: 360px;
+}
+
+.ds-card-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: rgba(255,255,255,0.35);
+  letter-spacing: 2px;
+}
+
+.ds-card-sub {
+  font-size: 12px;
+  color: rgba(255,255,255,0.45);
+}
+
+/* ── Clock ───────────────────────────────────────────── */
+.ds-clock-big {
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  font-size: 34px;
+  font-weight: 300;
+  color: #f1f5f9;
+}
+
+/* ── Pomodoro ─────────────────────────────────────────── */
+.ds-pom-value {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 28px;
+  font-weight: 400;
+  color: #7ec8a8;
+}
+
+.ds-btn-row {
+  spacing: 8px;
+}
+
+.ds-btn {
+  background: rgba(91,141,238,0.15);
+  border: 1px solid rgba(91,141,238,0.3);
+  border-radius: 8px;
+  padding: 6px 14px;
+  color: #8ab4f8;
+  font-size: 12px;
+}
+
+.ds-btn:hover {
+  background: rgba(91,141,238,0.28);
+}
+
+.ds-btn-ghost {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+  color: rgba(255,255,255,0.5);
+}
+
+.ds-btn-ghost:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+/* ── Calendar ─────────────────────────────────────────── */
+.ds-cal-grid {
+  spacing: 2px;
+}
+
+.ds-cal-row {
+  spacing: 2px;
+}
+
+.ds-cal-head {
+  font-size: 10px;
+  color: rgba(255,255,255,0.28);
+  font-weight: 600;
+  min-width: 22px;
+  text-align: center;
+}
+
+.ds-cal-day {
+  font-size: 11px;
+  color: rgba(255,255,255,0.5);
+  min-width: 22px;
+  text-align: center;
+  border-radius: 4px;
+  padding: 1px 2px;
+}
+
+.ds-cal-today {
+  background: #5b8dee;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+/* ── System Monitor ───────────────────────────────────── */
+.ds-bar-row {
+  spacing: 8px;
+}
+
+.ds-bar-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: rgba(255,255,255,0.45);
+  min-width: 38px;
+}
+
+.ds-bar-bg {
+  background: rgba(255,255,255,0.08);
+  border-radius: 3px;
+  height: 6px;
+  min-width: 160px;
+}
+
+.ds-bar-fill {
+  border-radius: 3px;
+  height: 6px;
+  width: 0px;
+  transition-duration: 600;
+}
+
+.ds-bar-val {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: rgba(255,255,255,0.55);
+  min-width: 36px;
+  text-align: right;
+}
+
+/* ── Quick Commands ───────────────────────────────────── */
+.ds-cmd-grid {
+  spacing: 5px;
+}
+
+.ds-cmd-btn {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 7px;
+  padding: 7px 10px;
+  color: #c8d8e8;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  text-align: left;
+}
+
+.ds-cmd-btn:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: rgba(255,255,255,0.18);
+}

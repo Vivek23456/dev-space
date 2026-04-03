@@ -1,0 +1,8 @@
+{
+  "name": "DevSpace Dashboard",
+  "description": "Developer-focused overlay dashboard — clock, system monitor, focus timer, quick commands. Toggle with F12.",
+  "uuid": "devspace@github.com",
+  "version": 1,
+  "shell-version": ["45", "46", "47", "48"],
+  "url": "https://github.com/YOUR_USERNAME/devspace-dashboard"
+}

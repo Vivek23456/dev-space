@@ -1,0 +1,65 @@
+# DevSpace Quick Commands Configuration
+# Edit this file to add, remove, or change commands.
+# Each command opens in a new gnome-terminal window.
+#
+# Fields:
+#   label   — text shown on the button (keep short, ~16 chars)
+#   cmd     — shell command to run
+#   color   — left-border accent color (any CSS hex)
+#   group   — used to visually group related commands (optional)
+
+commands:
+  - label: "git status"
+    cmd:   "git status"
+    color: "#7ec8a8"
+    group: git
+
+  - label: "git log"
+    cmd:   "git log --oneline --graph --all -20"
+    color: "#7ec8a8"
+    group: git
+
+  - label: "git diff"
+    cmd:   "git diff --stat"
+    color: "#7ec8a8"
+    group: git
+
+  - label: "npm run dev"
+    cmd:   "npm run dev"
+    color: "#f4a942"
+    group: node
+
+  - label: "yarn dev"
+    cmd:   "yarn dev"
+    color: "#f4a942"
+    group: node
+
+  - label: "npm test"
+    cmd:   "npm test"
+    color: "#f4a942"
+    group: node
+
+  - label: "nmap scan"
+    cmd:   "python3 ~/devspace/widgets/radar.py --target 192.168.1.0/24"
+    color: "#e06c75"
+    group: network
+
+  - label: "nmap ports"
+    cmd:   "python3 ~/devspace/widgets/radar.py --target localhost --ports"
+    color: "#e06c75"
+    group: network
+
+  - label: "sysmon"
+    cmd:   "python3 ~/devspace/widgets/sysmon.py --watch"
+    color: "#cc7adb"
+    group: system
+
+  - label: "htop"
+    cmd:   "htop"
+    color: "#cc7adb"
+    group: system
+
+  - label: "pomodoro"
+    cmd:   "python3 ~/devspace/widgets/pomodoro.py --minutes 25"
+    color: "#5b8dee"
+    group: productivity
